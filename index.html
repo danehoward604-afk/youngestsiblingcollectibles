@@ -293,32 +293,58 @@ const LINKS={
 /* Cards for sale. Add one object per card. era: current or vintage. sport: baseball, football or basketball.
    grade like 'PSA 10' (optional). photo: an uploaded image address (optional). links: full https addresses where it's listed. */
 const LISTINGS=[
-  {era:'current',sport:'baseball',player:'Christian Yelich',year:'2013',set:'Topps Update',cardNo:'US290',grade:'PSA 10',note:'Rookie',photo:'2013-topps-update-christian-yelich-us290-psa10.png',links:{ebay:'',depop:'',facebook:''}},
-  {era:'current',sport:'football',player:'Jabrill Peppers',year:'2017',set:'Panini Certified Gridiron Signatures',note:'Auto, numbered 04/50',photo:'2017-certified-gridiron-signatures-jabrill-peppers-auto-04-50.png',links:{ebay:'',depop:'',facebook:''}},
-  {era:'current',sport:'football',player:'JuJu Smith-Schuster',year:'2017',set:'Panini Rookies & Stars',note:'Rookie auto',photo:'2017-rookies-stars-juju-smith-schuster-rc-auto.png',links:{ebay:'',depop:'',facebook:''}},
-  {era:'current',sport:'basketball',player:'Cooper Flagg',year:'2025-26',set:'NBA Hoops',cardNo:'35',grade:'Degree 8',note:'Rookie, holo',photo:'2025-26-hoops-cooper-flagg-35-rc-holo-degree8-card.png',links:{ebay:'',depop:'',facebook:''}},
-  {era:'current',sport:'basketball',player:'Zion Williamson',year:'2019',set:'Panini Chronicles',cardNo:'143',grade:'PSA 10',note:'Rookie',photo:'2019-panini-chronicles-zion-williamson-143-psa10.png',links:{ebay:'',depop:'',facebook:''}},
-  {era:'current',sport:'basketball',player:'Tyler Herro',year:'2019',set:'Hoops Premium Stock',cardNo:'210',grade:'PSA 10',note:'Rookie, Silver Scope',photo:'2019-hoops-premium-stock-tyler-herro-210-silver-scope-psa10.png',links:{ebay:'',depop:'',facebook:''}},
-  {era:'vintage',sport:'baseball',player:'Chipper Jones',year:'1996',set:"Score Dugout Collection Series 2",cardNo:'47',grade:'PSA 9',note:"Artist's Proof",photo:'1996-score-dugout-ap-chipper-jones-47-psa9.png',links:{ebay:'',depop:'',facebook:''}},
-  {era:'vintage',sport:'baseball',player:'Rickey Henderson',year:'1980',set:'Topps',cardNo:'482',note:'Rookie',photo:'1980-topps-rickey-henderson-482-rc-raw.png',links:{ebay:'',depop:'',facebook:''}},
-  {era:'vintage',sport:'baseball',player:'Dave Righetti',year:'1991',set:'Upper Deck',cardNo:'448',grade:'BCCG 10',photo:'1991-upper-deck-dave-righetti-448-bccg10.png',links:{ebay:'',depop:'',facebook:''}},
-  {era:'vintage',sport:'football',player:'Walter Payton',year:'1976',set:'Topps',cardNo:'148',note:'Rookie',photo:'1976-topps-walter-payton-148-rc-raw.png',links:{ebay:'',depop:'',facebook:''}},
-  {era:'vintage',sport:'football',player:'Walter Payton',year:'1978',set:'Topps',note:'All-Pro',photo:'1978-topps-walter-payton-all-pro-raw.png',links:{ebay:'',depop:'',facebook:''}},
-  {era:'vintage',sport:'football',player:'John Unitas',year:'1972',set:'Topps',photo:'1972-topps-john-unitas-raw.png',links:{ebay:'',depop:'',facebook:''}},
-  {era:'vintage',sport:'football',player:'Art Monk',year:'1981',set:'Topps',note:'Rookie',photo:'1981-topps-art-monk-rc-raw.png',links:{ebay:'',depop:'',facebook:''}},
-  {era:'vintage',sport:'football',player:'Steve Young',year:'1994',set:'Select',cardNo:'36',grade:'BCCG 10',photo:'1994-select-steve-young-36-bccg10.png',links:{ebay:'',depop:'',facebook:''}}
+  {era:'current',sport:'baseball',player:'Christian Yelich',year:'2013',set:'Topps Update',cardNo:'US290',grade:'PSA 10',note:'Rookie',photo:'images/2013-topps-update-christian-yelich-us290-psa10.png',links:{ebay:'',depop:'',facebook:''}},
+  {era:'current',sport:'baseball',player:'Carter Jensen',set:'Topps Chrome',note:'Rookie auto, 1991 design, numbered 097/299',photo:'images/carter-jensen-topps-chrome-1991-design-rc-auto-097of299.webp',links:{ebay:'',depop:'',facebook:''}},
+  {era:'current',sport:'baseball',player:'Kyle Schwarber',set:'Topps',note:'Rookie, 1993 design',photo:'images/kyle-schwarber-topps-1993-design-rc.webp',links:{ebay:'',depop:'',facebook:''}},
+  {era:'current',sport:'baseball',player:'Andre Ethier',year:'2006',set:'Topps',note:'Rookie',photo:'images/andre-ethier-2006-topps-rc.webp',links:{ebay:'',depop:'',facebook:''}},
+  {era:'current',sport:'baseball',player:'Kumar Rocker',year:'2025',set:'Select',note:'Rookie, silver',photo:'images/kumar-rocker-2025-select-silver-rc.webp',links:{ebay:'',depop:'',facebook:''}},
+  {era:'current',sport:'baseball',player:'Rhett Lowder',year:'2025',set:'Select',note:'Rookie',photo:'images/rhett-lowder-2025-select-rc.webp',links:{ebay:'',depop:'',facebook:''}},
+  {era:'current',sport:'baseball',player:'Cody Bellinger and Aaron Judge',set:'Topps',note:'Slam & Salute, Yankees',photo:'images/yankees-slam-and-salute-bellinger-judge-topps.webp',links:{ebay:'',depop:'',facebook:''}},
+  {era:'current',sport:'baseball',player:'Schwarber, Ohtani and Soto',set:'Topps',note:'NL home run leaders',photo:'images/nl-hr-leaders-schwarber-ohtani-soto-topps.webp',links:{ebay:'',depop:'',facebook:''}},
+  {era:'current',sport:'football',player:'Jabrill Peppers',year:'2017',set:'Panini Certified Gridiron Signatures',note:'Auto, numbered 04/50',photo:'images/2017-certified-gridiron-signatures-jabrill-peppers-auto-04-50.png',links:{ebay:'',depop:'',facebook:''}},
+  {era:'current',sport:'football',player:'JuJu Smith-Schuster',year:'2017',set:'Panini Rookies & Stars',note:'Rookie auto',photo:'images/2017-rookies-stars-juju-smith-schuster-rc-auto.png',links:{ebay:'',depop:'',facebook:''}},
+  {era:'current',sport:'basketball',player:'Cooper Flagg',year:'2025-26',set:'NBA Hoops',cardNo:'35',grade:'Degree 8',note:'Rookie, holo',photo:'images/2025-26-hoops-cooper-flagg-35-rc-holo-degree8-card.png',links:{ebay:'',depop:'',facebook:''}},
+  {era:'current',sport:'basketball',player:'Zion Williamson',year:'2019',set:'Panini Chronicles',cardNo:'143',grade:'PSA 10',note:'Rookie',photo:'images/2019-panini-chronicles-zion-williamson-143-psa10.png',links:{ebay:'',depop:'',facebook:''}},
+  {era:'current',sport:'basketball',player:'Tyler Herro',year:'2019',set:'Hoops Premium Stock',cardNo:'210',grade:'PSA 10',note:'Rookie, Silver Scope',photo:'images/2019-hoops-premium-stock-tyler-herro-210-silver-scope-psa10.png',links:{ebay:'',depop:'',facebook:''}},
+  {era:'current',sport:'basketball',player:'Ja Morant',set:'Topps Chrome',note:'Space Walk insert, numbered 73/99',photo:'images/ja-morant-topps-chrome-space-walk-73of99.webp',links:{ebay:'',depop:'',facebook:''}},
+  {era:'current',sport:'basketball',player:'Caleb Foster',set:'Bowman Chrome University',note:'1st Bowman auto, numbered 017/499',photo:'images/caleb-foster-bowman-chrome-u-1st-auto-017of499.webp',links:{ebay:'',depop:'',facebook:''}},
+  {era:'current',sport:'basketball',player:'Javaris Crittenton',set:'Stadium Club',note:'Auto, X-Fractor',photo:'images/javaris-crittenton-stadium-club-auto-xfractor.webp',links:{ebay:'',depop:'',facebook:''}},
+  {era:'current',sport:'basketball',player:'Nene',set:'Donruss Optic Fastbreak Signatures',note:'Auto',photo:'images/nene-optic-fastbreak-signatures-auto.webp',links:{ebay:'',depop:'',facebook:''}},
+  {era:'current',sport:'basketball',player:'Walter Clayton Jr.',set:'Donruss Jersey Series',note:'Rookie, jersey patch',photo:'images/walter-clayton-jr-donruss-jersey-series-rc.webp',links:{ebay:'',depop:'',facebook:''}},
+  {era:'current',sport:'basketball',player:'Caris LeVert',set:'Panini Limited Unlimited Potential Materials',note:'Jersey, numbered 93/99',photo:'images/caris-levert-limited-unlimited-potential-materials-93of99.webp',links:{ebay:'',depop:'',facebook:''}},
+  {era:'current',sport:'basketball',player:'Ace Bailey',set:'NBA Hoops Next Episode',note:'Rookie',photo:'images/ace-bailey-hoops-next-episode-rc.webp',links:{ebay:'',depop:'',facebook:''}},
+  {era:'current',sport:'basketball',player:'Tyrese Maxey',set:'NBA Hoops',note:'Green, numbered 16/75',photo:'images/tyrese-maxey-hoops-green-16of75.webp',links:{ebay:'',depop:'',facebook:''}},
+  {era:'current',sport:'basketball',player:'Jaren Jackson Jr.',set:'Topps Chrome',note:'Blue, numbered 115/150',photo:'images/jaren-jackson-jr-topps-chrome-blue-115of150.webp',links:{ebay:'',depop:'',facebook:''}},
+  {era:'current',sport:'basketball',player:'Walter Clayton Jr.',set:'Donruss Unleashed',note:'Rookie, numbered 030/125',photo:'images/walter-clayton-jr-donruss-unleashed-rc-030of125.webp',links:{ebay:'',depop:'',facebook:''}},
+  {era:'current',sport:'basketball',player:'RJ Davis',set:'Signature Series',note:'Rookie, numbered to 55',photo:'images/rj-davis-signature-series-rc-of55.webp',links:{ebay:'',depop:'',facebook:''}},
+  {era:'current',sport:'basketball',player:'Jared McCain',set:'Prizm Draft Picks',note:'Rookie',photo:'images/jared-mccain-prizm-draft-picks-rc.webp',links:{ebay:'',depop:'',facebook:''}},
+  {era:'current',sport:'basketball',player:'Nikola Jokic',set:'Topps Chrome',note:'UFO insert',photo:'images/nikola-jokic-topps-chrome-ufo-insert.webp',links:{ebay:'',depop:'',facebook:''}},
+  {era:'current',sport:'basketball',player:'DeMar DeRozan',set:'Prizm',note:'Black and red wave',photo:'images/demar-derozan-prizm-black-red-wave.webp',links:{ebay:'',depop:'',facebook:''}},
+  {era:'current',sport:'basketball',player:'Chris Paul',set:'Select',note:'Blue Concourse',photo:'images/chris-paul-select-blue-concourse.webp',links:{ebay:'',depop:'',facebook:''}},
+  {era:'current',sport:'basketball',player:'Kristaps Porzingis',set:'Mosaic',note:'Stare Masters insert',photo:'images/kristaps-porzingis-mosaic-stare-masters.webp',links:{ebay:'',depop:'',facebook:''}},
+  {era:'current',sport:'basketball',player:'Terrence Shannon Jr.',set:'Topps Chrome',note:'Rookie, purple speckle, numbered to 299',photo:'images/terrence-shannon-jr-topps-chrome-rc-purple-speckle-of299.webp',links:{ebay:'',depop:'',facebook:''}},
+  {era:'current',sport:'basketball',player:'Shai Gilgeous-Alexander',set:'Donruss Crunch Time',note:'Press Proof',photo:'images/shai-gilgeous-alexander-donruss-crunch-time-press-proof.webp',links:{ebay:'',depop:'',facebook:''}},
+  {era:'current',sport:'basketball',player:'Cade Cunningham',set:'Donruss Crunch Time',note:'Purple Press Proof',photo:'images/cade-cunningham-donruss-crunch-time-press-proof-purple.webp',links:{ebay:'',depop:'',facebook:''}},
+  {era:'vintage',sport:'baseball',player:'Chipper Jones',year:'1996',set:"Score Dugout Collection Series 2",cardNo:'47',grade:'PSA 9',note:"Artist's Proof",photo:'images/1996-score-dugout-ap-chipper-jones-47-psa9.png',links:{ebay:'',depop:'',facebook:''}},
+  {era:'vintage',sport:'baseball',player:'Rickey Henderson',year:'1980',set:'Topps',cardNo:'482',note:'Rookie',photo:'images/1980-topps-rickey-henderson-482-rc-raw.png',links:{ebay:'',depop:'',facebook:''}},
+  {era:'vintage',sport:'baseball',player:'Dave Righetti',year:'1991',set:'Upper Deck',cardNo:'448',grade:'BCCG 10',photo:'images/1991-upper-deck-dave-righetti-448-bccg10.png',links:{ebay:'',depop:'',facebook:''}},
+  {era:'vintage',sport:'football',player:'Walter Payton',year:'1976',set:'Topps',cardNo:'148',note:'Rookie',photo:'images/1976-topps-walter-payton-148-rc-raw.png',links:{ebay:'',depop:'',facebook:''}},
+  {era:'vintage',sport:'football',player:'Walter Payton',year:'1978',set:'Topps',note:'All-Pro',photo:'images/1978-topps-walter-payton-all-pro-raw.png',links:{ebay:'',depop:'',facebook:''}},
+  {era:'vintage',sport:'football',player:'John Unitas',year:'1972',set:'Topps',photo:'images/1972-topps-john-unitas-raw.png',links:{ebay:'',depop:'',facebook:''}},
+  {era:'vintage',sport:'football',player:'Art Monk',year:'1981',set:'Topps',note:'Rookie',photo:'images/1981-topps-art-monk-rc-raw.png',links:{ebay:'',depop:'',facebook:''}},
+  {era:'vintage',sport:'football',player:'Steve Young',year:'1994',set:'Select',cardNo:'36',grade:'BCCG 10',photo:'images/1994-select-steve-young-36-bccg10.png',links:{ebay:'',depop:'',facebook:''}}
 ];
 const MODERN=[
-  {player:'Christian Yelich',photo:'2013-topps-update-christian-yelich-us290-psa10.png'},
-  {player:'Cooper Flagg',photo:'2025-26-hoops-cooper-flagg-35-rc-holo-degree8-card.png'},
-  {player:'Tyler Herro',photo:'2019-hoops-premium-stock-tyler-herro-210-silver-scope-psa10.png'},
-  {player:'JuJu Smith-Schuster',photo:'2017-rookies-stars-juju-smith-schuster-rc-auto.png'}
+  {player:'Christian Yelich',photo:'images/2013-topps-update-christian-yelich-us290-psa10.png'},
+  {player:'Cooper Flagg',photo:'images/2025-26-hoops-cooper-flagg-35-rc-holo-degree8-card.png'},
+  {player:'Tyler Herro',photo:'images/2019-hoops-premium-stock-tyler-herro-210-silver-scope-psa10.png'},
+  {player:'JuJu Smith-Schuster',photo:'images/2017-rookies-stars-juju-smith-schuster-rc-auto.png'}
 ];
 const VINTAGE=[
-  {player:'Chipper Jones',photo:'1996-score-dugout-ap-chipper-jones-47-psa9.png'},
-  {player:'Rickey Henderson',photo:'1980-topps-rickey-henderson-482-rc-raw.png'},
-  {player:'Walter Payton',photo:'1976-topps-walter-payton-148-rc-raw.png'},
-  {player:'Steve Young',photo:'1994-select-steve-young-36-bccg10.png'}
+  {player:'Chipper Jones',photo:'images/1996-score-dugout-ap-chipper-jones-47-psa9.png'},
+  {player:'Rickey Henderson',photo:'images/1980-topps-rickey-henderson-482-rc-raw.png'},
+  {player:'Walter Payton',photo:'images/1976-topps-walter-payton-148-rc-raw.png'},
+  {player:'Steve Young',photo:'images/1994-select-steve-young-36-bccg10.png'}
 ];
 const $=id=>document.getElementById(id);
 const e=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
