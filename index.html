@@ -215,6 +215,8 @@ footer .links a{color:#fff}
 .era>.wrap>p{color:var(--mute);margin:4px 0 8px}
 .cat{padding-block:22px;scroll-margin-top:130px}
 .cat h3{display:flex;align-items:baseline;gap:10px;font-size:28px;color:var(--ink);margin-bottom:16px}
+.dm{display:inline-block;margin:6px 0 4px;padding:8px 14px;border-radius:999px;background:var(--yel);color:var(--navy);font-weight:700;font-size:15px}.dm a{color:var(--navy)}
+.dmline{margin:-8px 0 16px;color:var(--mute);font-size:15px;font-weight:600}.dmline a{color:var(--blue)}
 .cat h3 small{font-family:Barlow,sans-serif;font-weight:500;font-size:15px;color:var(--mute)}
 .listings{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:28px 20px}
 .listings figure{margin:0}
@@ -245,11 +247,12 @@ footer .links a{color:#fff}
   <div class="hero"><div class="wrap">
     <h1>youngestsiblingcollectibles</h1>
     <p class="tag">Modern rookies, vintage legends and graded slabs in baseball, basketball and football. Live auctions on eBay.</p>
+    <p class="dm" id="heroDm">No set prices. Prices move and we take offers, so DM us for pricing.</p>
     <div class="acts" id="heroActs"></div>
     <div class="fan" id="fan"></div>
     <div class="shelf"></div>
   </div></div>
-  <div class="band"><div class="wrap"><span>Graded slabs and raw singles</span><span>Baseball, basketball, football</span><span>Live auctions on eBay</span></div></div>
+  <div class="band"><div class="wrap"><span>Graded slabs and raw singles</span><span>Baseball, basketball, football</span><span>Live auctions on eBay</span><span>DM for pricing</span></div></div>
 
   <div class="cats"><div class="wrap" id="catNav"></div></div>
   <section class="era" id="current"><div class="wrap"><div id="currentCats"></div></div></section>
@@ -378,10 +381,11 @@ ERAS.forEach(([era,en])=>{
   $(era+'Cats').innerHTML=SPORTS.map(([sp,sn])=>{
     const rows=LISTINGS.filter(c=>c.era===era&&c.sport===sp);
     const ig=url('instagram');
-    return `<div class="cat" id="${era}-${sp}"><h3>${en} ${sn.toLowerCase()}<small>${rows.length?rows.length+' for sale':''}</small></h3>${rows.length?`<div class="listings">${rows.map(listing).join('')}</div>`:SOON.includes(era+'-'+sp)?`<div class="cs"><b>Coming soon</b><p>${en} ${sn.toLowerCase()} is on the way. ${ig?`<a href="${e(ig)}" target="_blank" rel="noopener">Follow us on Instagram</a> for first looks.`:'Follow us on Instagram for first looks.'}</p></div>`:`<div class="soonbox"><div class="ghost"><i></i></div><p>${en} ${sn.toLowerCase()} cards are on the way. ${ig?`<a href="${e(ig)}" target="_blank" rel="noopener">Follow us on Instagram</a> to see new pickups first.`:'Follow us on Instagram to see new pickups first.'}</p></div>`}</div>`;
+    return `<div class="cat" id="${era}-${sp}"><h3>${en} ${sn.toLowerCase()}<small>${rows.length?rows.length+' for sale':''}</small></h3>${rows.length?`<p class="dmline">DM for pricing${ig?` on <a href="${e(ig)}" target="_blank" rel="noopener">Instagram</a>`:''}. Prices change and we're open to offers.</p><div class="listings">${rows.map(listing).join('')}</div>`:SOON.includes(era+'-'+sp)?`<div class="cs"><b>Coming soon</b><p>${en} ${sn.toLowerCase()} is on the way. ${ig?`<a href="${e(ig)}" target="_blank" rel="noopener">Follow us on Instagram</a> for first looks.`:'Follow us on Instagram for first looks.'}</p></div>`:`<div class="soonbox"><div class="ghost"><i></i></div><p>${en} ${sn.toLowerCase()} cards are on the way. ${ig?`<a href="${e(ig)}" target="_blank" rel="noopener">Follow us on Instagram</a> to see new pickups first.`:'Follow us on Instagram to see new pickups first.'}</p></div>`}</div>`;
   }).join('');
 });
 $('catNav').innerHTML=ERAS.flatMap(([era,en])=>SPORTS.map(([sp,sn])=>`<a href="#${era}-${sp}"${era==='vintage'?' class="v"':''}>${en} ${sn.toLowerCase()}${SOON.includes(era+'-'+sp)&&!LISTINGS.some(c=>c.era===era&&c.sport===sp)?' <small>soon</small>':''}</a>`)).join('');
+{const ig=url('instagram');if(ig)$('heroDm').innerHTML=`No set prices. Prices move and we take offers, so <a href="${e(ig)}" target="_blank" rel="noopener">DM us on Instagram</a> for pricing.`;}
 $('heroActs').innerHTML=btn('ebay','Shop our eBay store','y')+btn('instagram','Follow on Instagram','o');
 $('liveActs').innerHTML=btn('instagram','Get show dates on Instagram','y')+btn('ebay','Visit the eBay store','o');
 const SHOP=[
