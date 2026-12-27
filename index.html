@@ -3,11 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>youngestsiblingcollectibles</title>
+<title>Youngest Sibling Collectibles</title>
+<link rel="icon" type="image/png" href="images/ysc-favicon.png">
 <meta name="claude:search" content="The storefront page for a small sports card shop: a cover of featured modern rookie and vintage legend cards shown as graded slabs, then sections of cards for sale by era and sport (current and vintage baseball, football, basketball) with links to buy each one on eBay, Depop or Facebook, plus live auction info. Bright royal blue with wood-grain accents and a retro baseball script wordmark. Also a card shop homepage or collectibles showcase.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&family=Lobster&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a1533);--ink:light-dark(#0f1c3f,#eef2ff);--mute:light-dark(#56618a,#a8b3da);--panel:light-dark(#ffffff,#112150);--soft:light-dark(#f3f6fc,#0f1d47);--line:light-dark(#dfe4f1,#26366b);--head:light-dark(#1d4ed8,#7fa8ff);--navy:#0c1e4f;--blue:#1d4ed8;--wood:#d6bc86;--yel:#f2cf3d;--red:#d9342b;--grn:#178a55;--pos:light-dark(#11804c,#5fd69a);--neg:light-dark(#c4261f,#ff7b73);
 --woodimg:repeating-linear-gradient(90deg,transparent 0 5px,rgba(120,80,30,.14) 5px 6px,transparent 6px 13px,rgba(120,80,30,.07) 13px 15px,transparent 15px 23px,rgba(120,80,30,.1) 23px 24px,transparent 24px 31px),repeating-linear-gradient(90deg,rgba(255,255,255,.09) 0 2px,transparent 2px 9px),linear-gradient(180deg,rgba(255,255,255,.08),rgba(90,60,20,.1))}
@@ -17,7 +18,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Barlow,system
 pre,.scroll{overflow-x:auto}.scroll a{flex:none}code{overflow-wrap:anywhere}html{scroll-padding-top:80px}
 h1,h2,h3{font-family:"Barlow Condensed",Barlow,sans-serif;font-weight:700;line-height:1.05;margin:0}
 h2{font-size:clamp(30px,4vw,40px)}h3{font-size:22px;color:var(--head)}
-.script{font-family:Lobster,"Brush Script MT",cursive;font-weight:400}
+.script{font-family:"Barlow Condensed",sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:.02em}
 a{color:inherit}
 button,select,input,textarea{font:inherit;font-size:16px;color:inherit}
 button{min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid var(--line);background:var(--panel);font-weight:600;cursor:pointer}
@@ -43,7 +44,7 @@ nav a[aria-current=page]{background:var(--wood);color:var(--navy)}
 @media(max-width:860px){header .wrap{flex-wrap:wrap;gap:2px;padding-block:8px}.brand{font-size:22px}nav{width:100%;margin:0}}
 .hero{color:#fff;background:repeating-linear-gradient(90deg,rgba(255,255,255,.035) 0 1px,transparent 1px 34px),radial-gradient(ellipse 90% 80% at 50% 110%,#3d7bff 0%,var(--blue) 45%,var(--navy) 100%)}
 .hero .wrap{display:grid;justify-items:center;text-align:center;padding-block:40px 0}
-.hero h1{font-family:Lobster,"Brush Script MT",cursive;font-weight:400;font-size:clamp(28px,6.3vw,80px);line-height:1.1;text-shadow:3px 3px 0 var(--wood),6px 7px 0 rgba(0,0,0,.28);max-width:100%;overflow-wrap:anywhere}
+.hero h1{font-family:"Barlow Condensed",sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:.02em;font-size:clamp(28px,6.3vw,80px);line-height:1.1;text-shadow:3px 3px 0 var(--wood),6px 7px 0 rgba(0,0,0,.28);max-width:100%;overflow-wrap:anywhere}
 .hero p{font-size:18px;max-width:52ch;color:#dbe4ff;margin:14px 0 0}
 .hero .acts{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:22px}
 .hero .acts button{border-color:rgba(255,255,255,.6);background:transparent;color:#fff}
@@ -134,7 +135,7 @@ tbody tr:hover td{background:var(--soft)}
 .cover{container-type:inline-size;position:relative;aspect-ratio:1;border-radius:14px;overflow:hidden;color:#fff;background:radial-gradient(circle at 50% 64%,rgba(255,213,74,.55),transparent 42%),repeating-conic-gradient(from 0deg at 50% 64%,#1d4ed8 0 8deg,#2f66f2 8deg 16deg);display:flex;flex-direction:column;align-items:center;text-align:center;padding:6% 5% 0}
 .cover .live{display:flex;gap:2cqw;align-items:center;font-family:"Barlow Condensed",sans-serif;font-weight:700;font-size:6cqw}
 .cover .live b{background:var(--red);border-radius:99px;padding:.5cqw 3cqw;box-shadow:0 0 0 1cqw rgba(217,52,43,.3)}
-.cover .wm{font-family:Lobster,cursive;font-size:7.2cqw;line-height:1.1;margin-top:2cqw;text-shadow:.5cqw .5cqw 0 var(--wood),1cqw 1.2cqw 0 rgba(0,0,0,.3);white-space:nowrap}
+.cover .wm{font-size:7.2cqw;line-height:1.1;margin-top:2cqw;text-shadow:.5cqw .5cqw 0 var(--wood),1cqw 1.2cqw 0 rgba(0,0,0,.3);white-space:nowrap}
 .cover .ttl{font-family:"Barlow Condensed",sans-serif;font-weight:700;font-size:7cqw;line-height:1.05;margin-top:1.5cqw;text-shadow:0 .4cqw 1cqw rgba(0,0,0,.35)}
 .cover .sl{display:flex;justify-content:center;align-items:flex-end;margin-top:auto;width:100%;position:relative;z-index:1}
 .cover .sl>div{width:29%;margin-inline:-1.2%;transform:rotate(var(--r)) translateY(var(--y));filter:drop-shadow(0 2cqw 2cqw rgba(0,0,0,.4))}
@@ -176,7 +177,7 @@ footer button{border-color:rgba(255,255,255,.5);background:transparent;color:#ff
 .case figcaption span{color:var(--mute);font-size:15px}
 .row{margin-top:20px}
 .row+.row{margin-top:56px}
-.row h3{font-family:Lobster,cursive;font-weight:400;font-size:32px;color:var(--head);margin-bottom:22px}
+.row h3{font-family:"Barlow Condensed",sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:.02em;font-size:32px;color:var(--head);margin-bottom:22px}
 @media(max-width:560px){.case{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.case figcaption b{font-size:16px}.case figcaption span{font-size:12px}}
 .shop{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:18px}
 .tile2{border-radius:18px;padding:24px;color:#fff;display:flex;flex-direction:column;gap:10px;min-height:230px;box-shadow:0 10px 26px rgba(12,30,79,.16)}
@@ -203,7 +204,7 @@ footer .links a{color:#fff}
 
 .vcover{color:#fff;background:repeating-linear-gradient(90deg,rgba(255,255,255,.03) 0 1px,transparent 1px 34px),linear-gradient(180deg,var(--navy),#162d6e)}
 .vcover .wrap{display:grid;justify-items:center;text-align:center;padding-top:44px}
-.vcover h2{font-family:Lobster,cursive;font-weight:400;font-size:clamp(34px,5.5vw,60px);text-shadow:3px 3px 0 var(--wood),6px 7px 0 rgba(0,0,0,.28)}
+.vcover h2{font-family:"Barlow Condensed",sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:.02em;font-size:clamp(34px,5.5vw,60px);text-shadow:3px 3px 0 var(--wood),6px 7px 0 rgba(0,0,0,.28)}
 .vcover p{color:#d7e0ff;margin:8px 0 0;font-size:17px}
 .cats{position:sticky;top:68px;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
 .cats .wrap{display:flex;gap:8px;overflow-x:auto;padding-block:10px;scrollbar-width:none}
@@ -211,7 +212,7 @@ footer .links a{color:#fff}
 .cats a.v{border-color:#c8ab72;background-color:var(--wood);background-image:var(--woodimg);color:var(--navy)}
 @media(max-width:860px){.cats{top:96px}}
 .era{padding-block:40px 8px}
-.era>.wrap>h2{font-family:Lobster,cursive;font-weight:400;font-size:clamp(36px,5vw,52px);color:var(--head)}
+.era>.wrap>h2{font-family:"Barlow Condensed",sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:.02em;font-size:clamp(36px,5vw,52px);color:var(--head)}
 .era>.wrap>p{color:var(--mute);margin:4px 0 8px}
 .cat{padding-block:22px;scroll-margin-top:130px}
 .cat h3{display:flex;align-items:baseline;gap:10px;font-size:28px;color:var(--ink);margin-bottom:16px}
@@ -232,20 +233,24 @@ footer .links a{color:#fff}
 .soonbox p{margin:0;color:var(--mute)}
 .soonbox a{color:var(--head);font-weight:600}
 .cs{display:grid;justify-items:center;text-align:center;gap:6px;padding:36px 20px;border-radius:18px;background-color:var(--wood);background-image:var(--woodimg);color:var(--navy);box-shadow:inset 0 0 0 3px rgba(12,30,79,.12)}
-.cs b{font-family:Lobster,cursive;font-weight:400;font-size:clamp(34px,5vw,48px);line-height:1.1}
+.cs b{font-family:"Barlow Condensed",sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:.02em;font-size:clamp(34px,5vw,48px);line-height:1.1}
 .cs p{margin:0;font-size:16px;max-width:40ch}
 .cs a{color:var(--navy);font-weight:700}
 .cats a small{font-weight:500;opacity:.75}
+.brand img{display:block;height:46px;width:auto}@media(max-width:860px){.brand img{height:36px}}
+.hero h1.logo{text-shadow:none;line-height:0;margin-bottom:12px}.hero h1.logo img{display:inline-block;width:min(680px,92%);height:auto;filter:drop-shadow(3px 3px 0 var(--wood)) drop-shadow(5px 6px 0 rgba(0,0,0,.25))}
+.flogo{display:block;height:40px;width:auto}
+.cover .wm img{display:block;width:70%;height:auto;margin:0 auto;filter:drop-shadow(.4cqw .4cqw 0 var(--wood))}
 </style>
 </head>
 <body>
 <header><div class="wrap">
-  <a class="brand script" href="#top">youngestsiblingcollectibles</a>
+  <a class="brand" href="#top"><img src="images/ysc-logo-white.png" alt="Youngest Sibling Collectibles"></a>
   <nav class="scroll" aria-label="Sections"><a href="#current">Current</a><a href="#vintage">Vintage</a><a href="#shop">Shop</a><a href="#live">Live auctions</a></nav>
 </div></header>
 <main id="top">
   <div class="hero"><div class="wrap">
-    <h1>youngestsiblingcollectibles</h1>
+    <h1 class="logo"><img src="images/ysc-logo-white.png" alt="Youngest Sibling Collectibles"></h1>
     <p class="tag">Modern rookies, vintage legends and graded slabs in baseball, basketball and football. Live auctions on eBay.</p>
     <p class="dm" id="heroDm">No set prices. Prices move and we take offers, so DM us for pricing.</p>
     <div class="acts" id="heroActs"></div>
@@ -281,7 +286,7 @@ footer .links a{color:#fff}
   </div></div>
 </main>
 <footer><div class="wrap">
-  <span class="script">youngestsiblingcollectibles</span>
+  <img class="flogo" src="images/ysc-logo-white.png" alt="Youngest Sibling Collectibles">
   <span class="links" id="footLinks"></span>
 </div></footer>
 <script>
